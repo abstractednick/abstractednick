@@ -16,71 +16,87 @@ Android / mobile engineer in Ahmedabad. I ship product-shaped apps and libraries
 
 ## Featured work
 
-Products and toolkits I want a recruiter to open first — agentic AI systems up top, then the pinned mobile / systems work.
+Agentic AI systems up top, then mobile / systems toolkits. Pin cards use a stable stats mirror; tech icons from [skillicons.dev](https://skillicons.dev).
 
 <table>
   <tr>
-    <td>
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/abstractednick/Fire-and-Smoke-Detection">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=Fire-and-Smoke-Detection&theme=github_dark&hide_border=true" alt="Fire-and-Smoke-Detection" />
+        <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=Fire-and-Smoke-Detection&theme=react&hide_border=true&show_owner=false" alt="Fire-and-Smoke-Detection" />
       </a>
       <br/>
-      Real-time fire &amp; smoke detection — YOLOv11, FastAPI, React dashboard, and an MCP agent layer for incident summaries.
+      <img src="https://skillicons.dev/icons?i=python,fastapi,react,ts,opencv,docker&theme=dark" alt="Python FastAPI React TypeScript OpenCV Docker" />
+      <br/>
+      <sub>Real-time fire &amp; smoke detection — YOLOv11, FastAPI, React dashboard, MCP agent layer.</sub>
     </td>
-    <td>
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/abstractednick/OutreachAI">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=OutreachAI&theme=github_dark&hide_border=true" alt="OutreachAI" />
+        <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=OutreachAI&theme=react&hide_border=true&show_owner=false" alt="OutreachAI" />
       </a>
       <br/>
-      Agentic sales outreach — Claude generates each email by stage, sequences adapt on reply, FastAPI + Next.js dashboard.
+      <img src="https://skillicons.dev/icons?i=python,fastapi,nextjs,postgres,docker&theme=dark" alt="Python FastAPI Next.js Postgres Docker" />
+      <br/>
+      <sub>Agentic sales outreach — Claude generates each email by stage; sequences adapt on reply.</sub>
     </td>
   </tr>
   <tr>
-    <td>
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/abstractednick/CulturePulse">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=CulturePulse&theme=github_dark&hide_border=true" alt="CulturePulse" />
+        <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=CulturePulse&theme=react&hide_border=true&show_owner=false" alt="CulturePulse" />
       </a>
       <br/>
-      Map-first Gen Z micro-scenes: skate meetups, study circles, open mics. TypeScript + Android Compose.
+      <img src="https://skillicons.dev/icons?i=ts,react,kotlin,android,vite,tailwind&theme=dark" alt="TypeScript React Kotlin Android Vite Tailwind" />
+      <br/>
+      <sub>Map-first Gen Z micro-scenes — TypeScript API + Android Compose client.</sub>
     </td>
-    <td>
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/abstractednick/ScreenLess">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=ScreenLess&theme=github_dark&hide_border=true" alt="ScreenLess" />
+        <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=ScreenLess&theme=react&hide_border=true&show_owner=false" alt="ScreenLess" />
       </a>
       <br/>
-      Going offline as a shared challenge — streaks, group windows, nudges instead of doomscroll.
+      <img src="https://skillicons.dev/icons?i=ts,react,nodejs,vite&theme=dark" alt="TypeScript React Node Vite" />
+      <br/>
+      <sub>Going offline as a shared challenge — streaks, group windows, soft nudges.</sub>
     </td>
   </tr>
   <tr>
-    <td>
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/abstractednick/DevCanvas">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=DevCanvas&theme=github_dark&hide_border=true" alt="DevCanvas" />
+        <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=DevCanvas&theme=react&hide_border=true&show_owner=false" alt="DevCanvas" />
       </a>
       <br/>
-      A developer life log: repos, IDE, installs, and learning — auto-built into a visual timeline.
+      <img src="https://skillicons.dev/icons?i=kotlin,android&theme=dark" alt="Kotlin Android" />
+      <br/>
+      <sub>Developer life log — repos, IDE, installs, and learning on a visual timeline.</sub>
     </td>
-    <td>
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/abstractednick/PixelGuard">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=PixelGuard&theme=github_dark&hide_border=true" alt="PixelGuard" />
+        <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=PixelGuard&theme=react&hide_border=true&show_owner=false" alt="PixelGuard" />
       </a>
       <br/>
-      Memory-safe image/video loading for Android — downsampling, device tiers, OOM debug metrics.
+      <img src="https://skillicons.dev/icons?i=kotlin,android&theme=dark" alt="Kotlin Android" />
+      <br/>
+      <sub>Memory-safe image/video loading — downsampling, device tiers, OOM metrics.</sub>
     </td>
   </tr>
   <tr>
-    <td>
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/abstractednick/SyncBox">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=SyncBox&theme=github_dark&hide_border=true" alt="SyncBox" />
+        <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=SyncBox&theme=react&hide_border=true&show_owner=false" alt="SyncBox" />
       </a>
       <br/>
-      Offline-first Flutter toolkit: local DB as source of truth, durable outbox, conflict strategies.
+      <img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark" alt="Flutter Dart" />
+      <br/>
+      <sub>Offline-first Flutter sync — local DB as source of truth, durable outbox.</sub>
     </td>
-    <td>
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/abstractednick/TraceForge">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=TraceForge&theme=github_dark&hide_border=true" alt="TraceForge" />
+        <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=TraceForge&theme=react&hide_border=true&show_owner=false" alt="TraceForge" />
       </a>
       <br/>
-      Android runtime tracing over JVMTI — method/thread timelines and flame charts without the pain.
+      <img src="https://skillicons.dev/icons?i=kotlin,android&theme=dark" alt="Kotlin Android" />
+      <br/>
+      <sub>Android runtime tracing over JVMTI — method timelines and flame charts.</sub>
     </td>
   </tr>
 </table>
