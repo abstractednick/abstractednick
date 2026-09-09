@@ -14,12 +14,19 @@ Android / mobile engineer in Ahmedabad. I ship product-shaped apps and libraries
   </a>
 </p>
 
-## Pinned work
+## Featured work
 
-These are the six repositories pinned on my profile — products and toolkits I want a recruiter to open first.
+Products and toolkits I want a recruiter to open first — led by real-time CV, then the pinned mobile / systems work.
 
 <table>
   <tr>
+    <td>
+      <a href="https://github.com/abstractednick/Fire-and-Smoke-Detection">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=Fire-and-Smoke-Detection&theme=github_dark&hide_border=true" alt="Fire-and-Smoke-Detection" />
+      </a>
+      <br/>
+      Real-time fire &amp; smoke detection — YOLOv11, FastAPI, React dashboard, and an MCP agent layer for incident summaries.
+    </td>
     <td>
       <a href="https://github.com/abstractednick/CulturePulse">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=CulturePulse&theme=github_dark&hide_border=true" alt="CulturePulse" />
@@ -27,6 +34,8 @@ These are the six repositories pinned on my profile — products and toolkits I 
       <br/>
       Map-first Gen Z micro-scenes: skate meetups, study circles, open mics. TypeScript + Android Compose.
     </td>
+  </tr>
+  <tr>
     <td>
       <a href="https://github.com/abstractednick/ScreenLess">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=ScreenLess&theme=github_dark&hide_border=true" alt="ScreenLess" />
@@ -34,8 +43,6 @@ These are the six repositories pinned on my profile — products and toolkits I 
       <br/>
       Going offline as a shared challenge — streaks, group windows, nudges instead of doomscroll.
     </td>
-  </tr>
-  <tr>
     <td>
       <a href="https://github.com/abstractednick/DevCanvas">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=DevCanvas&theme=github_dark&hide_border=true" alt="DevCanvas" />
@@ -43,6 +50,8 @@ These are the six repositories pinned on my profile — products and toolkits I 
       <br/>
       A developer life log: repos, IDE, installs, and learning — auto-built into a visual timeline.
     </td>
+  </tr>
+  <tr>
     <td>
       <a href="https://github.com/abstractednick/PixelGuard">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=PixelGuard&theme=github_dark&hide_border=true" alt="PixelGuard" />
@@ -50,8 +59,6 @@ These are the six repositories pinned on my profile — products and toolkits I 
       <br/>
       Memory-safe image/video loading for Android — downsampling, device tiers, OOM debug metrics.
     </td>
-  </tr>
-  <tr>
     <td>
       <a href="https://github.com/abstractednick/SyncBox">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=SyncBox&theme=github_dark&hide_border=true" alt="SyncBox" />
@@ -59,6 +66,8 @@ These are the six repositories pinned on my profile — products and toolkits I 
       <br/>
       Offline-first Flutter toolkit: local DB as source of truth, durable outbox, conflict strategies.
     </td>
+  </tr>
+  <tr>
     <td>
       <a href="https://github.com/abstractednick/TraceForge">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=TraceForge&theme=github_dark&hide_border=true" alt="TraceForge" />
@@ -66,6 +75,7 @@ These are the six repositories pinned on my profile — products and toolkits I 
       <br/>
       Android runtime tracing over JVMTI — method/thread timelines and flame charts without the pain.
     </td>
+    <td></td>
   </tr>
 </table>
 
