@@ -16,7 +16,7 @@ Android / mobile engineer in Ahmedabad. I ship product-shaped apps and libraries
 
 ## Featured work
 
-Pin cards use a stable stats mirror. Tech icons match each repo’s real dependencies (not guesses).
+Pin cards use a stable stats mirror. **Tech** = languages/frameworks from each repo’s manifests. **Services** = external APIs / platforms only when found in code or dependency files (not roadmap docs). No Firebase — none of these repos ship `google-services.json` or Firebase SDKs.
 
 <table>
   <tr>
@@ -25,18 +25,25 @@ Pin cards use a stable stats mirror. Tech icons match each repo’s real depende
         <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=Fire-and-Smoke-Detection&theme=react&hide_border=true" alt="Fire-and-Smoke-Detection" />
       </a>
       <br/>
-      <img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,opencv,react,ts,vite,tailwind,docker&theme=dark" alt="Python FastAPI PyTorch OpenCV React TypeScript Vite Tailwind Docker" />
+      <img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,opencv,react,ts,vite,tailwind,docker&theme=dark" alt="stack" />
       <br/>
-      <sub>YOLOv11 (Ultralytics) + FastAPI + OpenCV · React/Vite dashboard · MCP agent layer</sub>
+      <img src="https://img.shields.io/badge/Roboflow-training_data-6706CE?style=flat-square" alt="Roboflow" />
+      <img src="https://img.shields.io/badge/Hugging%20Face-weights-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
+      <br/>
+      <sub>Verified: <code>roboflow</code> + Ultralytics/Torch/OpenCV · HF hub download script · FastAPI + React/Vite · MCP server</sub>
     </td>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/abstractednick/OutreachAI">
         <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=OutreachAI&theme=react&hide_border=true" alt="OutreachAI" />
       </a>
       <br/>
-      <img src="https://skillicons.dev/icons?i=python,fastapi,nextjs,react,ts,tailwind,postgres,docker&theme=dark" alt="Python FastAPI Next.js React TypeScript Tailwind Postgres Docker" />
+      <img src="https://skillicons.dev/icons?i=python,fastapi,nextjs,react,ts,tailwind,postgres,docker&theme=dark" alt="stack" />
       <br/>
-      <sub>FastAPI + SQLModel + Anthropic Claude · Next.js 14 dashboard · Postgres + Docker Compose</sub>
+      <img src="https://img.shields.io/badge/Anthropic-Claude-191919?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic" />
+      <img src="https://img.shields.io/badge/Resend-email-000000?style=flat-square&logo=resend&logoColor=white" alt="Resend" />
+      <img src="https://img.shields.io/badge/PostgreSQL-16-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <br/>
+      <sub>Verified: <code>anthropic</code> + <code>resend</code> in requirements · SQLModel/Postgres compose · optional IMAP reply poll</sub>
     </td>
   </tr>
   <tr>
@@ -45,18 +52,26 @@ Pin cards use a stable stats mirror. Tech icons match each repo’s real depende
         <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=CulturePulse&theme=react&hide_border=true" alt="CulturePulse" />
       </a>
       <br/>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,ts,react,vite,tailwind,kotlin,android,docker&theme=dark" alt="Node Express TypeScript React Vite Tailwind Kotlin Android Docker" />
+      <img src="https://skillicons.dev/icons?i=nodejs,express,ts,react,vite,tailwind,kotlin,docker&theme=dark" alt="stack" />
       <br/>
-      <sub>Express/TS API · React + Leaflet map · Jetpack Compose Android · Docker</sub>
+      <img src="https://img.shields.io/badge/Android-Compose-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+      <img src="https://img.shields.io/badge/Leaflet-maps-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet" />
+      <img src="https://img.shields.io/badge/OpenStreetMap-tiles-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white" alt="OpenStreetMap" />
+      <br/>
+      <sub>Verified: Express/TS + React-Leaflet + OSM tiles · Compose Android · no Firebase/FCM in code (docs-only future)</sub>
     </td>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/abstractednick/ScreenLess">
         <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=ScreenLess&theme=react&hide_border=true" alt="ScreenLess" />
       </a>
       <br/>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,ts,prisma,react,vite,kotlin,android,postgres,docker&theme=dark" alt="Node Express TypeScript Prisma React Vite Kotlin Android Postgres Docker" />
+      <img src="https://skillicons.dev/icons?i=nodejs,express,ts,prisma,react,vite,kotlin,postgres,docker&theme=dark" alt="stack" />
       <br/>
-      <sub>Express + Prisma + Postgres · React/Vite admin · Compose + Hilt + Room Android</sub>
+      <img src="https://img.shields.io/badge/Android-Compose%20%2B%20Hilt%20%2B%20Room-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+      <img src="https://img.shields.io/badge/Prisma-ORM-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+      <img src="https://img.shields.io/badge/PostgreSQL-compose-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <br/>
+      <sub>Verified: Express + Prisma (SQLite portfolio / Postgres compose) · no Firebase SDK (FCM only logged as future contract)</sub>
     </td>
   </tr>
   <tr>
@@ -65,18 +80,24 @@ Pin cards use a stable stats mirror. Tech icons match each repo’s real depende
         <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=DevCanvas&theme=react&hide_border=true" alt="DevCanvas" />
       </a>
       <br/>
-      <img src="https://skillicons.dev/icons?i=kotlin,android,js,html,css&theme=dark" alt="Kotlin Android JavaScript HTML CSS" />
+      <img src="https://skillicons.dev/icons?i=kotlin,js,html,css&theme=dark" alt="stack" />
       <br/>
-      <sub>Kotlin + Jetpack Compose + Room · static HTML/JS studio preview</sub>
+      <img src="https://img.shields.io/badge/Android-Compose%20%2B%20Room-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+      <br/>
+      <sub>Verified: local-first Compose + Room · GitHub connector is demo/stub (no live OAuth token path) · no SaaS</sub>
     </td>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/abstractednick/PixelGuard">
         <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=PixelGuard&theme=react&hide_border=true" alt="PixelGuard" />
       </a>
       <br/>
-      <img src="https://skillicons.dev/icons?i=kotlin,android&theme=dark" alt="Kotlin Android" />
+      <img src="https://skillicons.dev/icons?i=kotlin&theme=dark" alt="stack" />
       <br/>
-      <sub>Pure Kotlin Android library — Coil &amp; Glide adapters (no other runtime stack)</sub>
+      <img src="https://img.shields.io/badge/Android-library-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+      <img src="https://img.shields.io/badge/Coil-2.7-000000?style=flat-square" alt="Coil" />
+      <img src="https://img.shields.io/badge/Glide-4.16-000000?style=flat-square" alt="Glide" />
+      <br/>
+      <sub>Verified: Kotlin modules + Coil/Glide adapters in Gradle — libraries, not cloud services</sub>
     </td>
   </tr>
   <tr>
@@ -85,18 +106,20 @@ Pin cards use a stable stats mirror. Tech icons match each repo’s real depende
         <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=SyncBox&theme=react&hide_border=true" alt="SyncBox" />
       </a>
       <br/>
-      <img src="https://skillicons.dev/icons?i=dart,flutter&theme=dark" alt="Dart Flutter" />
+      <img src="https://skillicons.dev/icons?i=dart,flutter&theme=dark" alt="stack" />
       <br/>
-      <sub>Dart 3.7 package for Flutter — zero runtime deps in core (offline-first sync)</sub>
+      <sub>Verified: Dart package for Flutter · <code>dependencies: {}</code> in pubspec — no external SaaS</sub>
     </td>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/abstractednick/TraceForge">
         <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=TraceForge&theme=react&hide_border=true" alt="TraceForge" />
       </a>
       <br/>
-      <img src="https://skillicons.dev/icons?i=kotlin,cpp,python,cmake,android&theme=dark" alt="Kotlin C++ Python CMake Android" />
+      <img src="https://skillicons.dev/icons?i=kotlin,cpp,python,cmake&theme=dark" alt="stack" />
       <br/>
-      <sub>Kotlin runtime + C++17 JVMTI agent (CMake) · zero-dep Python CLI</sub>
+      <img src="https://img.shields.io/badge/Android-JVMTI%20agent-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+      <br/>
+      <sub>Verified: Kotlin runtime + C++17/CMake agent + zero-dep Python CLI · no cloud APM</sub>
     </td>
   </tr>
 </table>
