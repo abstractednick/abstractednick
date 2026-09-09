@@ -16,87 +16,87 @@ Android / mobile engineer in Ahmedabad. I ship product-shaped apps and libraries
 
 ## Featured work
 
-Agentic AI systems up top, then mobile / systems toolkits. Pin cards use a stable stats mirror; tech icons from [skillicons.dev](https://skillicons.dev).
+Pin cards use a stable stats mirror. Tech icons match each repo’s real dependencies (not guesses).
 
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/abstractednick/Fire-and-Smoke-Detection">
-        <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=Fire-and-Smoke-Detection&theme=react&hide_border=true&show_owner=false" alt="Fire-and-Smoke-Detection" />
+        <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=Fire-and-Smoke-Detection&theme=react&hide_border=true" alt="Fire-and-Smoke-Detection" />
       </a>
       <br/>
-      <img src="https://skillicons.dev/icons?i=python,fastapi,react,ts,opencv,docker&theme=dark" alt="Python FastAPI React TypeScript OpenCV Docker" />
+      <img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,opencv,react,ts,vite,tailwind,docker&theme=dark" alt="Python FastAPI PyTorch OpenCV React TypeScript Vite Tailwind Docker" />
       <br/>
-      <sub>Real-time fire &amp; smoke detection — YOLOv11, FastAPI, React dashboard, MCP agent layer.</sub>
+      <sub>YOLOv11 (Ultralytics) + FastAPI + OpenCV · React/Vite dashboard · MCP agent layer</sub>
     </td>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/abstractednick/OutreachAI">
-        <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=OutreachAI&theme=react&hide_border=true&show_owner=false" alt="OutreachAI" />
+        <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=OutreachAI&theme=react&hide_border=true" alt="OutreachAI" />
       </a>
       <br/>
-      <img src="https://skillicons.dev/icons?i=python,fastapi,nextjs,postgres,docker&theme=dark" alt="Python FastAPI Next.js Postgres Docker" />
+      <img src="https://skillicons.dev/icons?i=python,fastapi,nextjs,react,ts,tailwind,postgres,docker&theme=dark" alt="Python FastAPI Next.js React TypeScript Tailwind Postgres Docker" />
       <br/>
-      <sub>Agentic sales outreach — Claude generates each email by stage; sequences adapt on reply.</sub>
+      <sub>FastAPI + SQLModel + Anthropic Claude · Next.js 14 dashboard · Postgres + Docker Compose</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/abstractednick/CulturePulse">
-        <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=CulturePulse&theme=react&hide_border=true&show_owner=false" alt="CulturePulse" />
+        <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=CulturePulse&theme=react&hide_border=true" alt="CulturePulse" />
       </a>
       <br/>
-      <img src="https://skillicons.dev/icons?i=ts,react,kotlin,android,vite,tailwind&theme=dark" alt="TypeScript React Kotlin Android Vite Tailwind" />
+      <img src="https://skillicons.dev/icons?i=nodejs,express,ts,react,vite,tailwind,kotlin,android,docker&theme=dark" alt="Node Express TypeScript React Vite Tailwind Kotlin Android Docker" />
       <br/>
-      <sub>Map-first Gen Z micro-scenes — TypeScript API + Android Compose client.</sub>
+      <sub>Express/TS API · React + Leaflet map · Jetpack Compose Android · Docker</sub>
     </td>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/abstractednick/ScreenLess">
-        <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=ScreenLess&theme=react&hide_border=true&show_owner=false" alt="ScreenLess" />
+        <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=ScreenLess&theme=react&hide_border=true" alt="ScreenLess" />
       </a>
       <br/>
-      <img src="https://skillicons.dev/icons?i=ts,react,nodejs,vite&theme=dark" alt="TypeScript React Node Vite" />
+      <img src="https://skillicons.dev/icons?i=nodejs,express,ts,prisma,react,vite,kotlin,android,postgres,docker&theme=dark" alt="Node Express TypeScript Prisma React Vite Kotlin Android Postgres Docker" />
       <br/>
-      <sub>Going offline as a shared challenge — streaks, group windows, soft nudges.</sub>
+      <sub>Express + Prisma + Postgres · React/Vite admin · Compose + Hilt + Room Android</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/abstractednick/DevCanvas">
-        <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=DevCanvas&theme=react&hide_border=true&show_owner=false" alt="DevCanvas" />
+        <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=DevCanvas&theme=react&hide_border=true" alt="DevCanvas" />
       </a>
       <br/>
-      <img src="https://skillicons.dev/icons?i=kotlin,android&theme=dark" alt="Kotlin Android" />
+      <img src="https://skillicons.dev/icons?i=kotlin,android,js,html,css&theme=dark" alt="Kotlin Android JavaScript HTML CSS" />
       <br/>
-      <sub>Developer life log — repos, IDE, installs, and learning on a visual timeline.</sub>
+      <sub>Kotlin + Jetpack Compose + Room · static HTML/JS studio preview</sub>
     </td>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/abstractednick/PixelGuard">
-        <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=PixelGuard&theme=react&hide_border=true&show_owner=false" alt="PixelGuard" />
+        <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=PixelGuard&theme=react&hide_border=true" alt="PixelGuard" />
       </a>
       <br/>
       <img src="https://skillicons.dev/icons?i=kotlin,android&theme=dark" alt="Kotlin Android" />
       <br/>
-      <sub>Memory-safe image/video loading — downsampling, device tiers, OOM metrics.</sub>
+      <sub>Pure Kotlin Android library — Coil &amp; Glide adapters (no other runtime stack)</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/abstractednick/SyncBox">
-        <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=SyncBox&theme=react&hide_border=true&show_owner=false" alt="SyncBox" />
+        <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=SyncBox&theme=react&hide_border=true" alt="SyncBox" />
       </a>
       <br/>
-      <img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark" alt="Flutter Dart" />
+      <img src="https://skillicons.dev/icons?i=dart,flutter&theme=dark" alt="Dart Flutter" />
       <br/>
-      <sub>Offline-first Flutter sync — local DB as source of truth, durable outbox.</sub>
+      <sub>Dart 3.7 package for Flutter — zero runtime deps in core (offline-first sync)</sub>
     </td>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/abstractednick/TraceForge">
-        <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=TraceForge&theme=react&hide_border=true&show_owner=false" alt="TraceForge" />
+        <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=abstractednick&repo=TraceForge&theme=react&hide_border=true" alt="TraceForge" />
       </a>
       <br/>
-      <img src="https://skillicons.dev/icons?i=kotlin,android&theme=dark" alt="Kotlin Android" />
+      <img src="https://skillicons.dev/icons?i=kotlin,cpp,python,cmake,android&theme=dark" alt="Kotlin C++ Python CMake Android" />
       <br/>
-      <sub>Android runtime tracing over JVMTI — method timelines and flame charts.</sub>
+      <sub>Kotlin runtime + C++17 JVMTI agent (CMake) · zero-dep Python CLI</sub>
     </td>
   </tr>
 </table>
